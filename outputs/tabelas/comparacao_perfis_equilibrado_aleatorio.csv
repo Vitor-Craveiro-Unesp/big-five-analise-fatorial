@@ -1,0 +1,11 @@
+﻿tipo_perfil,id_resposta,dimensao,escore_fatorial,percentil,distancia_media_ao_50,distancia_euclidiana_ao_50
+Mais equilibrado,401900,Extroversão,-0.0234,49.8324,1.4078,3.7471
+Mais equilibrado,401900,Estabilidade emocional,0.0495,51.5261,1.4078,3.7471
+Mais equilibrado,401900,Amabilidade,0.177,52.4353,1.4078,3.7471
+Mais equilibrado,401900,Conscienciosidade,0.0197,50.5838,1.4078,3.7471
+Mais equilibrado,401900,Abertura à experiência,0.0168,47.6735,1.4078,3.7471
+Aleatório,62793,Extroversão,0.7104,75.1274,17.6046,48.6871
+Aleatório,62793,Estabilidade emocional,-1.2186,11.1935,17.6046,48.6871
+Aleatório,62793,Amabilidade,-0.1833,36.9516,17.6046,48.6871
+Aleatório,62793,Conscienciosidade,0.1174,54.5455,17.6046,48.6871
+Aleatório,62793,Abertura à experiência,0.2262,56.495,17.6046,48.6871

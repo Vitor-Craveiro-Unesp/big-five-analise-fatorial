@@ -1,0 +1,55 @@
+﻿fator,posicao,item,dimensao_teorica,carga_fatorial,carga_absoluta
+Fator_1,1,extroversao_04,Extroversão,-0.7945,0.7945
+Fator_1,2,extroversao_02,Extroversão,-0.7548,0.7548
+Fator_1,3,extroversao_10,Extroversão,-0.7126,0.7126
+Fator_1,4,extroversao_05,Extroversão,0.7053,0.7053
+Fator_1,5,extroversao_07,Extroversão,0.6972,0.6972
+Fator_1,6,extroversao_01,Extroversão,0.6826,0.6826
+Fator_1,7,extroversao_08,Extroversão,-0.6439,0.6439
+Fator_1,8,extroversao_09,Extroversão,0.6437,0.6437
+Fator_1,9,extroversao_03,Extroversão,0.5801,0.5801
+Fator_2,1,estabilidade_emocional_06,Estabilidade emocional,0.761,0.761
+Fator_2,2,estabilidade_emocional_08,Estabilidade emocional,0.7476,0.7476
+Fator_2,3,estabilidade_emocional_01,Estabilidade emocional,0.7458,0.7458
+Fator_2,4,estabilidade_emocional_09,Estabilidade emocional,0.7233,0.7233
+Fator_2,5,estabilidade_emocional_07,Estabilidade emocional,0.7203,0.7203
+Fator_2,6,estabilidade_emocional_03,Estabilidade emocional,0.6442,0.6442
+Fator_2,7,estabilidade_emocional_02,Estabilidade emocional,-0.6435,0.6435
+Fator_2,8,estabilidade_emocional_10,Estabilidade emocional,0.6048,0.6048
+Fator_2,9,estabilidade_emocional_05,Estabilidade emocional,0.5078,0.5078
+Fator_3,1,amabilidade_04,Amabilidade,0.8147,0.8147
+Fator_3,2,amabilidade_09,Amabilidade,0.6999,0.6999
+Fator_3,3,amabilidade_05,Amabilidade,-0.6895,0.6895
+Fator_3,4,amabilidade_07,Amabilidade,-0.6397,0.6397
+Fator_3,5,amabilidade_06,Amabilidade,0.6238,0.6238
+Fator_3,6,amabilidade_08,Amabilidade,0.5589,0.5589
+Fator_3,7,amabilidade_01,Amabilidade,-0.5405,0.5405
+Fator_3,8,amabilidade_02,Amabilidade,0.532,0.532
+Fator_3,9,amabilidade_03,Amabilidade,-0.4267,0.4267
+Fator_4,1,conscienciosidade_01,Conscienciosidade,0.6466,0.6466
+Fator_4,2,conscienciosidade_09,Conscienciosidade,0.6424,0.6424
+Fator_4,3,conscienciosidade_05,Conscienciosidade,0.6396,0.6396
+Fator_4,4,conscienciosidade_06,Conscienciosidade,-0.6328,0.6328
+Fator_4,5,conscienciosidade_07,Conscienciosidade,0.5995,0.5995
+Fator_4,6,conscienciosidade_02,Conscienciosidade,-0.5863,0.5863
+Fator_4,7,conscienciosidade_04,Conscienciosidade,-0.5586,0.5586
+Fator_4,8,conscienciosidade_08,Conscienciosidade,-0.4762,0.4762
+Fator_4,9,conscienciosidade_10,Conscienciosidade,0.4577,0.4577
+Fator_5,1,abertura_experiencia_10,Abertura à experiência,0.6612,0.6612
+Fator_5,2,abertura_experiencia_02,Abertura à experiência,-0.603,0.603
+Fator_5,3,abertura_experiencia_01,Abertura à experiência,0.5965,0.5965
+Fator_5,4,abertura_experiencia_08,Abertura à experiência,0.5692,0.5692
+Fator_5,5,abertura_experiencia_05,Abertura à experiência,0.557,0.557
+Fator_5,6,abertura_experiencia_03,Abertura à experiência,0.5395,0.5395
+Fator_5,7,abertura_experiencia_04,Abertura à experiência,-0.539,0.539
+Fator_5,8,abertura_experiencia_06,Abertura à experiência,-0.5023,0.5023
+Fator_5,9,abertura_experiencia_07,Abertura à experiência,0.4505,0.4505
+Fator_6,1,abertura_experiencia_10,Abertura à experiência,0.3723,0.3723
+Fator_6,2,abertura_experiencia_03,Abertura à experiência,0.3517,0.3517
+Fator_6,3,abertura_experiencia_05,Abertura à experiência,0.333,0.333
+Fator_6,4,estabilidade_emocional_02,Estabilidade emocional,0.2911,0.2911
+Fator_6,5,abertura_experiencia_06,Abertura à experiência,-0.2649,0.2649
+Fator_6,6,amabilidade_10,Amabilidade,0.2214,0.2214
+Fator_6,7,estabilidade_emocional_04,Estabilidade emocional,0.2043,0.2043
+Fator_6,8,amabilidade_01,Amabilidade,0.1796,0.1796
+Fator_6,9,abertura_experiencia_08,Abertura à experiência,-0.1556,0.1556

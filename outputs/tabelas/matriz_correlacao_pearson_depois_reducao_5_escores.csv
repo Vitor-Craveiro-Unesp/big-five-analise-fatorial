@@ -1,0 +1,6 @@
+﻿,escore_extroversao,escore_estabilidade_emocional,escore_amabilidade,escore_conscienciosidade,escore_abertura_experiencia
+escore_extroversao,1.0,-0.2911,0.2784,0.0842,0.1925
+escore_estabilidade_emocional,-0.2911,1.0,-0.048,-0.3172,-0.0577
+escore_amabilidade,0.2784,-0.048,1.0,0.1989,0.1512
+escore_conscienciosidade,0.0842,-0.3172,0.1989,1.0,0.0931
+escore_abertura_experiencia,0.1925,-0.0577,0.1512,0.0931,1.0

@@ -1,0 +1,4 @@
+﻿item,dimensao_teorica,qtd_cargas_relevantes,fatores_com_carga_relevante,Fator_1,Fator_2,Fator_3,Fator_4,Fator_5,Fator_6
+abertura_experiencia_03,Abertura à experiência,2,"Fator_5, Fator_6",-0.0666,0.0776,0.0514,-0.1146,0.5395,0.3517
+abertura_experiencia_05,Abertura à experiência,2,"Fator_5, Fator_6",0.1184,-0.0668,-0.1159,0.1103,0.557,0.333
+abertura_experiencia_10,Abertura à experiência,2,"Fator_5, Fator_6",0.0642,-0.0207,-0.0383,-0.0202,0.6612,0.3723

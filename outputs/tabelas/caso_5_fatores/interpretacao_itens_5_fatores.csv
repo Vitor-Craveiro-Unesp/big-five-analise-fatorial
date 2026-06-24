@@ -1,0 +1,51 @@
+﻿item,dimensao_teorica,fator_principal,carga_principal,carga_principal_abs,Fator_1,Fator_2,Fator_3,Fator_4,Fator_5
+extroversao_01,Extroversão,Fator_1,0.7177,0.7177,0.7177,0.0466,0.001,-0.0129,-0.0226
+extroversao_02,Extroversão,Fator_1,-0.7232,0.7232,-0.7232,-0.1062,-0.0617,0.0178,0.0085
+extroversao_03,Extroversão,Fator_1,0.6065,0.6065,0.6065,-0.1845,0.1926,0.044,-0.0852
+extroversao_04,Extroversão,Fator_1,-0.7634,0.7634,-0.7634,0.0071,0.033,-0.0256,0.0398
+extroversao_05,Extroversão,Fator_1,0.7163,0.7163,0.7163,0.0258,0.1317,0.0635,0.0074
+extroversao_06,Extroversão,Fator_1,-0.5288,0.5288,-0.5288,-0.0181,-0.0675,-0.0172,-0.2285
+extroversao_07,Extroversão,Fator_1,0.7198,0.7198,0.7198,0.004,0.0804,0.0098,-0.033
+extroversao_08,Extroversão,Fator_1,-0.6356,0.6356,-0.6356,-0.0498,0.1071,0.0625,-0.0154
+extroversao_09,Extroversão,Fator_1,0.6648,0.6648,0.6648,0.0248,-0.1089,-0.0471,0.0834
+extroversao_10,Extroversão,Fator_1,-0.6901,0.6901,-0.6901,0.0627,0.0068,-0.0187,0.0407
+estabilidade_emocional_01,Estabilidade emocional,Fator_2,0.7331,0.7331,-0.0306,0.7331,0.1139,0.0878,-0.0771
+estabilidade_emocional_02,Estabilidade emocional,Fator_2,-0.5954,0.5954,0.0168,-0.5954,-0.0022,-0.1339,0.0243
+estabilidade_emocional_03,Estabilidade emocional,Fator_2,0.6377,0.6377,-0.0875,0.6377,0.1929,0.1103,-0.0053
+estabilidade_emocional_04,Estabilidade emocional,Fator_2,-0.3822,0.3822,0.1113,-0.3822,-0.0578,0.0568,-0.0977
+estabilidade_emocional_05,Estabilidade emocional,Fator_2,0.5185,0.5185,0.0348,0.5185,0.0074,-0.008,-0.099
+estabilidade_emocional_06,Estabilidade emocional,Fator_2,0.7665,0.7665,0.078,0.7665,0.024,0.0356,-0.0936
+estabilidade_emocional_07,Estabilidade emocional,Fator_2,0.7312,0.7312,0.1261,0.7312,-0.0291,-0.0642,-0.0041
+estabilidade_emocional_08,Estabilidade emocional,Fator_2,0.7559,0.7559,0.1135,0.7559,-0.0442,-0.0685,-0.0057
+estabilidade_emocional_09,Estabilidade emocional,Fator_2,0.7274,0.7274,0.1051,0.7274,-0.188,0.0803,-0.0379
+estabilidade_emocional_10,Estabilidade emocional,Fator_2,0.5894,0.5894,-0.1728,0.5894,0.0044,-0.1148,0.1059
+amabilidade_01,Amabilidade,Fator_3,-0.5277,0.5277,0.0564,0.0293,-0.5277,0.0196,-0.0442
+amabilidade_02,Amabilidade,Fator_3,0.5326,0.5326,0.277,-0.0147,0.5326,-0.064,0.037
+amabilidade_03,Amabilidade,Fator_3,-0.4272,0.4272,0.2012,0.2228,-0.4272,-0.1163,0.0722
+amabilidade_04,Amabilidade,Fator_3,0.821,0.821,-0.0629,0.0697,0.821,-0.0347,-0.0237
+amabilidade_05,Amabilidade,Fator_3,-0.6787,0.6787,-0.0512,-0.0061,-0.6787,0.0612,0.0087
+amabilidade_06,Amabilidade,Fator_3,0.6288,0.6288,-0.0668,0.1634,0.6288,-0.0195,-0.0899
+amabilidade_07,Amabilidade,Fator_3,-0.6314,0.6314,-0.212,0.0503,-0.6314,0.06,-0.0057
+amabilidade_08,Amabilidade,Fator_3,0.5637,0.5637,0.0672,0.006,0.5637,0.0397,-0.0178
+amabilidade_09,Amabilidade,Fator_3,0.7057,0.7057,0.0173,0.1341,0.7057,-0.0008,0.0127
+amabilidade_10,Amabilidade,Fator_3,0.362,0.362,0.2622,-0.0842,0.362,0.0681,0.0366
+conscienciosidade_01,Conscienciosidade,Fator_4,0.649,0.649,0.0177,0.0044,-0.0488,0.649,0.054
+conscienciosidade_02,Conscienciosidade,Fator_4,-0.5841,0.5841,0.0573,0.0196,0.0767,-0.5841,0.1295
+conscienciosidade_03,Conscienciosidade,Fator_4,0.4053,0.4053,-0.0567,0.0873,0.0367,0.4053,0.2135
+conscienciosidade_04,Conscienciosidade,Fator_4,-0.5552,0.5552,0.0007,0.2726,0.0188,-0.5552,0.0267
+conscienciosidade_05,Conscienciosidade,Fator_4,0.6406,0.6406,0.0769,0.0253,-0.0079,0.6406,-0.1192
+conscienciosidade_06,Conscienciosidade,Fator_4,-0.6273,0.6273,0.0293,0.0716,0.0465,-0.6273,0.0806
+conscienciosidade_07,Conscienciosidade,Fator_4,0.6004,0.6004,-0.0334,0.1728,-0.0246,0.6004,-0.018
+conscienciosidade_08,Conscienciosidade,Fator_4,-0.4728,0.4728,-0.0049,0.1378,-0.0938,-0.4728,-0.0162
+conscienciosidade_09,Conscienciosidade,Fator_4,0.6439,0.6439,0.0563,0.1217,0.0474,0.6439,-0.1006
+conscienciosidade_10,Conscienciosidade,Fator_4,0.4616,0.4616,0.0116,0.0561,-0.0149,0.4616,0.2134
+abertura_experiencia_01,Abertura à experiência,Fator_5,0.5785,0.5785,0.019,-0.0163,-0.0885,0.0306,0.5785
+abertura_experiencia_02,Abertura à experiência,Fator_5,-0.5896,0.5896,0.0636,0.1958,0.011,0.0437,-0.5896
+abertura_experiencia_03,Abertura à experiência,Fator_5,0.5441,0.5441,0.0056,0.1152,0.0657,-0.0996,0.5441
+abertura_experiencia_04,Abertura à experiência,Fator_5,-0.529,0.529,0.0903,0.1078,-0.091,0.116,-0.529
+abertura_experiencia_05,Abertura à experiência,Fator_5,0.5634,0.5634,0.1794,-0.0333,-0.0998,0.1192,0.5634
+abertura_experiencia_06,Abertura à experiência,Fator_5,-0.5096,0.5096,-0.0197,0.0223,-0.0691,0.055,-0.5096
+abertura_experiencia_07,Abertura à experiência,Fator_5,0.4545,0.4545,0.0351,-0.1246,-0.0728,0.1422,0.4545
+abertura_experiencia_08,Abertura à experiência,Fator_5,0.5537,0.5537,0.0247,0.0698,-0.1559,-0.022,0.5537
+abertura_experiencia_09,Abertura à experiência,Fator_5,0.38,0.38,-0.1666,0.1167,0.1625,0.0286,0.38
+abertura_experiencia_10,Abertura à experiência,Fator_5,0.664,0.664,0.133,0.0164,-0.0213,-0.0072,0.664

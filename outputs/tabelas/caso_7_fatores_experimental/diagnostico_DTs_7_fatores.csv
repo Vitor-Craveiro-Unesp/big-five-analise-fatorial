@@ -1,0 +1,8 @@
+﻿dt,qtd_itens,media_carga_abs,menor_carga_abs,maior_carga_abs,classificacao
+DT1,10,0.6776,0.5597,0.8086,DT com quantidade alta de itens associados
+DT2,10,0.6576,0.4278,0.7625,DT com quantidade alta de itens associados
+DT3,10,0.5932,0.3736,0.8286,DT com quantidade alta de itens associados
+DT4,10,0.5698,0.3876,0.6767,DT com quantidade alta de itens associados
+DT5,5,0.6132,0.2216,0.8351,DT com quantidade intermediária de itens associados
+DT6,3,0.6952,0.4263,0.8379,DT com quantidade intermediária de itens associados
+DT7,2,0.3758,0.354,0.3975,DT com poucos itens associados

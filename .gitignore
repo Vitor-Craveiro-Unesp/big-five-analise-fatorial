@@ -1,0 +1,20 @@
+# Ambientes
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Bases grandes
+data/data-final.csv
+data/raw/data-final.csv
+data/processed/*.csv
+
+# Logs e temporários
+*.log
+*.tmp
